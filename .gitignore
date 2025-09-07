@@ -7,3 +7,6 @@
 
 # sst
 .sst
+
+#ignore idea files
+.idea
